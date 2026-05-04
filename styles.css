@@ -1,0 +1,8 @@
+body {
+  margin: 0;
+  overflow: hidden;
+  background: radial-gradient(circle, #0b1d26, #000);
+}
+canvas {
+  display: block;
+}
